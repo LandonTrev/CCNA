@@ -220,9 +220,13 @@ Each device has its own network stack.
 
 ### Adjacent-layer interaction
 
-![](../Images/Pasted%20image%2020261027195137.png)
+![576](../Images/Pasted%20image%2020261027195137.png)
 
 ### Same-layer Interaction
 ![571](../Images/Pasted%20image%2020261027195216.png)
 
 ![573](../Images/Pasted%20image%2020261027195340.png)
+
+
+### The OSI Model
+In the 1970s and 80's, the International Organization for Standardization (ISO) designed a 7-layer Open Systems Interconnection (OSI) model and a matching protocol suite. 

@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "42002dddb15e564f",
+            "id": "bce1edb522af0160",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "TCP IP Model"
             }
+          },
+          {
+            "id": "f8d5ff1afdddd023",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Obsidian Vault/Notes/Ethernet LAN Switching.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Ethernet LAN Switching"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -100,7 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Obsidian Vault/Notes/Interfaces and Cables 10-27-2026.md",
+                "file": "Obsidian Vault/Notes/Intro to the CLI.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -189,28 +204,37 @@
       "bases:Create new base": false
     }
   },
-  "active": "42002dddb15e564f",
+  "active": "f8d5ff1afdddd023",
   "lastOpenFiles": [
+    "Obsidian Vault/Images/Pasted image 20261113125122.png",
+    "Obsidian Vault/Images/Pasted image 20261113124454.png",
+    "Obsidian Vault/Notes/Network Devices 9-15-2026.md",
+    "Obsidian Vault/Notes/Ethernet LAN Switching.md",
+    "Obsidian Vault/Notes/TCP IP Model.md",
+    "Obsidian Vault/Notes/Interfaces and Cables 10-27-2026.md",
+    "Obsidian Vault/Notes/Intro to the CLI.md",
+    "Packet Tracer Labs/Day 04 Lab - Basic Device Security.pkt~",
+    "Obsidian Vault/Images/Pasted image 20261111210800.png",
+    "Obsidian Vault/Images/Pasted image 20261111210227.png",
+    "Obsidian Vault/Images/Pasted image 20261111125029.png",
+    "Obsidian Vault/Images/Pasted image 20261111124950.png",
+    "Obsidian Vault/Images/Pasted image 20261111124545.png",
+    "Obsidian Vault/Images/Pasted image 20261111124526.png",
+    "Obsidian Vault/Roadmap/CCNA 200-301 v1.1 Roadmap.md",
+    "Obsidian Vault/Lab Write Ups/Day 3 OSI Model Write-Up.md",
+    "Packet Tracer Labs/Day 04 Lab - Basic Device Security.pkt",
+    "Packet Tracer Labs/Day 03 Lab - OSI Model.pkt~",
+    "Obsidian Vault/Lab Write Ups/Untitled 2.md",
+    "Obsidian Vault/Lab Write Ups/Untitled 1.md",
+    "Packet Tracer Labs/Day 03 Lab - OSI Model.pkt",
     "Obsidian Vault/Images/Pasted image 20261027195340.png",
     "Obsidian Vault/Images/Pasted image 20261027195216.png",
     "Obsidian Vault/Images/Pasted image 20261027195137.png",
-    "Obsidian Vault/Images/Pasted image 20261027194451.png",
-    "Obsidian Vault/Images/Pasted image 20261027194050.png",
-    "Obsidian Vault/Images/Pasted image 20261027193918.png",
-    "Obsidian Vault/Images/Pasted image 20261027193728.png",
-    "Obsidian Vault/Images/Pasted image 20261027191352.png",
-    "Obsidian Vault/Images/Pasted image 20261027191106.png",
-    "Obsidian Vault/Images/Pasted image 20261027190209.png",
-    "Obsidian Vault/Images/Pasted image 20261027182930.png",
-    "Obsidian Vault/Notes/Interfaces and Cables 10-27-2026.md",
-    "Obsidian Vault/Notes/TCP IP Model.md",
     "fix_obsidian_images (1).py",
     "fix_obsidian_images 1.py",
     "Untitled 1.base",
     "Untitled.canvas",
     "Untitled.base",
-    "fix_obsidian_images.py",
-    "Obsidian Vault/Roadmap/CCNA 200-301 v1.1 Roadmap.md",
-    "Obsidian Vault/Notes/Network Devices 9-15-2026.md"
+    "fix_obsidian_images.py"
   ]
 }
