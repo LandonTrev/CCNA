@@ -4,11 +4,46 @@
     "type": "split",
     "children": [
       {
-        "id": "296592ddcf0fb92b",
+        "id": "d4cef45dc991e64a",
         "type": "tabs",
         "children": [
           {
             "id": "bce1edb522af0160",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Obsidian Vault/Lab Write Ups/Day 3 - OSI Model Write-Up.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Day 3 - OSI Model Write-Up"
+            }
+          },
+          {
+            "id": "7ef7848a9141e5d3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Obsidian Vault/Lab Write Ups/Day 6 - Ethernet LAN Switching Lab.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Day 6 - Ethernet LAN Switching Lab"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "296592ddcf0fb92b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a637531a0ccce215",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,21 +57,20 @@
             }
           },
           {
-            "id": "f8d5ff1afdddd023",
+            "id": "1baa325eede88cd8",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Obsidian Vault/Notes/Ethernet LAN Switching.md",
+                "file": "Obsidian Vault/Notes/Ethernet LAN Switching (Part 2).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Ethernet LAN Switching"
+              "title": "Ethernet LAN Switching (Part 2)"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -98,8 +132,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 292.70001220703125
   },
   "right": {
     "id": "f09311d0c2505e6d",
@@ -204,32 +237,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "f8d5ff1afdddd023",
+  "active": "7ef7848a9141e5d3",
   "lastOpenFiles": [
-    "Obsidian Vault/Images/Pasted image 20261113125122.png",
-    "Obsidian Vault/Images/Pasted image 20261113124454.png",
-    "Obsidian Vault/Notes/Network Devices 9-15-2026.md",
-    "Obsidian Vault/Notes/Ethernet LAN Switching.md",
     "Obsidian Vault/Notes/TCP IP Model.md",
-    "Obsidian Vault/Notes/Interfaces and Cables 10-27-2026.md",
-    "Obsidian Vault/Notes/Intro to the CLI.md",
-    "Packet Tracer Labs/Day 04 Lab - Basic Device Security.pkt~",
-    "Obsidian Vault/Images/Pasted image 20261111210800.png",
-    "Obsidian Vault/Images/Pasted image 20261111210227.png",
-    "Obsidian Vault/Images/Pasted image 20261111125029.png",
-    "Obsidian Vault/Images/Pasted image 20261111124950.png",
-    "Obsidian Vault/Images/Pasted image 20261111124545.png",
-    "Obsidian Vault/Images/Pasted image 20261111124526.png",
+    "Obsidian Vault/Notes/Ethernet LAN Switching (Part 2).md",
+    "Obsidian Vault/Lab Write Ups/Day 6 - Ethernet LAN Switching Lab.md",
+    "Day 5 – Ethernet LAN Switching.md",
+    "Obsidian Vault/Lab Write Ups/Day 3 - OSI Model Write-Up.md",
     "Obsidian Vault/Roadmap/CCNA 200-301 v1.1 Roadmap.md",
-    "Obsidian Vault/Lab Write Ups/Day 3 OSI Model Write-Up.md",
+    "Obsidian Vault/Notes/Ethernet LAN Switching.md",
+    "Obsidian Vault/Images/Pasted image 20261203175757.png",
+    "Obsidian Vault/Lab Write Ups/Untitled 1.md",
+    "Obsidian Vault/Lab Write Ups/Untitled 2.md",
+    "Obsidian Vault/Notes/Network Devices 9-15-2026.md",
+    "Obsidian Vault/Notes/Intro to the CLI.md",
+    "Obsidian Vault/Notes/Interfaces and Cables 10-27-2026.md",
+    "Obsidian Vault/Images/Pasted image 20261203163908.png",
+    "Obsidian Vault/Images/Pasted image 20261203162121.png",
+    "Obsidian Vault/Images/Pasted image 20261203161456.png",
+    "Obsidian Vault/Images/Pasted image 20261203161256.png",
+    "Obsidian Vault/Images/Pasted image 20261118220243.png",
+    "Obsidian Vault/Images/Pasted image 20261118214948.png",
+    "Obsidian Vault/Images/Pasted image 20261118214910.png",
+    "Obsidian Vault/Images/Pasted image 20261118213608.png",
+    "Obsidian Vault/Images/Pasted image 20261118213550.png",
+    "Packet Tracer Labs/Day 06 Lab - Ethernet LAN Switching.pkt",
+    "Packet Tracer Labs/Day 04 Lab - Basic Device Security.pkt~",
     "Packet Tracer Labs/Day 04 Lab - Basic Device Security.pkt",
     "Packet Tracer Labs/Day 03 Lab - OSI Model.pkt~",
-    "Obsidian Vault/Lab Write Ups/Untitled 2.md",
-    "Obsidian Vault/Lab Write Ups/Untitled 1.md",
     "Packet Tracer Labs/Day 03 Lab - OSI Model.pkt",
-    "Obsidian Vault/Images/Pasted image 20261027195340.png",
-    "Obsidian Vault/Images/Pasted image 20261027195216.png",
-    "Obsidian Vault/Images/Pasted image 20261027195137.png",
     "fix_obsidian_images (1).py",
     "fix_obsidian_images 1.py",
     "Untitled 1.base",
