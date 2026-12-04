@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Obsidian Vault/Roadmap/CCNA 200-301 v1.1 Roadmap.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CCNA 200-301 v1.1 Roadmap"
+              "title": "README"
             }
           }
         ],
@@ -237,14 +237,15 @@
       "bases:Create new base": false
     }
   },
-  "active": "7ef7848a9141e5d3",
+  "active": "32dc254962e619e2",
   "lastOpenFiles": [
+    "Obsidian Vault/Roadmap/CCNA 200-301 v1.1 Roadmap.md",
+    "README.md",
     "Obsidian Vault/Lab Write Ups/Day 6 - Ethernet LAN Switching Lab.md",
     "Obsidian Vault/Notes/TCP IP Model.md",
     "Obsidian Vault/Notes/Ethernet LAN Switching (Part 2).md",
     "Day 5 – Ethernet LAN Switching.md",
     "Obsidian Vault/Lab Write Ups/Day 3 - OSI Model Write-Up.md",
-    "Obsidian Vault/Roadmap/CCNA 200-301 v1.1 Roadmap.md",
     "Obsidian Vault/Notes/Ethernet LAN Switching.md",
     "Obsidian Vault/Images/Pasted image 20261203175757.png",
     "Obsidian Vault/Lab Write Ups/Untitled 1.md",
